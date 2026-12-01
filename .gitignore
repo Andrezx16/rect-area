@@ -1,0 +1,9 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Calibración local y archivos temporales del programa
+/calibracion.json
+/*.tmp
